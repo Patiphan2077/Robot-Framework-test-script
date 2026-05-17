@@ -1,0 +1,5 @@
+.venv/
+.continue/
+*.html
+*.xml
+*.log
